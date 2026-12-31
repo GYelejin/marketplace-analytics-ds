@@ -1,0 +1,7 @@
+valid_event_types:
+  - view
+  - favorite
+  - order
+
+min_views: 5
+top_n: 10
